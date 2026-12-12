@@ -120,3 +120,12 @@
 核对原 SnowScene+Festive.swift：车从右向左开，雪粉初始水平速度 -320…-140，因此并非直接朝车后喷。关键在 SnowScene.swift stepFlakes：每帧水平速度乘 max(0,1-1.2*dt)，雪粉减速而车辆继续前进，相对看起来落在车后。V5.5 补回该衰减，以及 windBias*55 的雪团风偏移。是否落到车后取决于车速、喷射速度、风和在空中持续时间，不保证所有粒子始终在车后。
 
 沿用 V5.4 粒子直径 +25%、上抛初速 +15%。阻力按原版应用于所有重力雪团（含窗口掉雪），不影响普通飘雪。96 项自检通过，包含水平衰减、指定轨迹中车辆超过雪粉、风速映射检查。实际视觉仍需用户实机体验。
+
+## 下载与构建
+
+Windows 便携包：[下载最新版](https://github.com/xianjianlicheng/SnowTale-Win/releases/latest)。
+
+源码构建需要 .NET 8 SDK，在仓库根目录运行：
+dotnet publish SnowTale.Windows.csproj -c Release -r win-x64 --self-contained true -o publish
+
+原项目：https://github.com/xianjianlicheng/SnowTale
