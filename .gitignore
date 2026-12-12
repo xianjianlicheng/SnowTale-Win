@@ -1,0 +1,7 @@
+# Build outputs
+bin/
+obj/
+*.user
+*.suo
+# Local helper scripts
+*.py
