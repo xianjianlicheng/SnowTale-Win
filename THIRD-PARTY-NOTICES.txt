@@ -1,0 +1,19 @@
+SnowTale for Windows
+
+Source project: SnowTale, MIT license; see LICENSE distributed alongside this file.
+Original Swift sources, procedural artwork designs and Windows adaptation are included in the source distribution.
+The cabin photograph is reused unchanged from assets/screensaver_bg.jpg in the source project; its independent author/license is not identified in the source repository. Confirm the image rights before redistributing commercially.
+
+Included music (unchanged audio recordings):
+- We Wish You a Merry Christmas (We Wish You.mp3)
+- Jingle Bells (Jingle Bells.mp3)
+- Deck the Halls B (Deck the Halls B.mp3)
+- Silent Night (Silent Night.mp3)
+- Dance of the Sugar Plum Fairies (Dance Of The Sugar Plum Fairies.mp3)
+Author: Kevin MacLeod — https://incompetech.com/
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Music credits and licensing are reproduced from the upstream SnowTale project.
+The synthesized bell is generated locally by the Windows implementation.
+
+No network requests, analytics or account registration are used by this application.
